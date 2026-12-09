@@ -95,7 +95,7 @@ void bubbleSort(vector<InventoryItem>& items, int choice, bool ascending) {
     bool swapped;
 
     //Outer loop runs through the list multiple times
-    for(size_t i=0; i<items.size()-1; i++) {
+    for(size_t i=0; i+1<items.size(); i++) {
         swapped=false;
 
         //Inner loop compares adjacent items and swap if necessary
